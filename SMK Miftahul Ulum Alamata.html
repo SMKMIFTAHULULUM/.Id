@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Website resmi SMK Miftahul Ulum Alamata, Bojonegoro. Program keahlian Desain Komunikasi Visual.">
+<title>SMK Miftahul Ulum Alamata</title>
+<style>
+:root{--navy:#101B35;--blue:#2563EB;--sky:#38BDF8;--gold:#F5B942;--bg:#F3F6FB;--card:rgba(255,255,255,.75);--tx:#101B35;--mu:#55627f;--bd:rgba(16,27,53,.1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1226;--card:rgba(24,36,70,.7);--tx:#eef3ff;--mu:#9fb0d6;--bd:rgba(255,255,255,.12);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1226;--card:rgba(24,36,70,.7);--tx:#eef3ff;--mu:#9fb0d6;--bd:rgba(255,255,255,.12);color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--tx);line-height:1.6;background-image:radial-gradient(var(--bd) 1px,transparent 1px);background-size:22px 22px}
+a{color:inherit;text-decoration:none}
+#prog{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--gold));width:0;z-index:60}
+#load{position:fixed;inset:0;background:var(--navy);display:grid;place-items:center;z-index:100;transition:opacity .5s;color:#fff}
+#load b{display:block;width:64px;height:64px;margin:0 auto 12px;background:var(--gold);color:var(--navy);display:grid;place-items:center;font-size:28px;border-radius:12px;animation:pu 1s infinite alternate}
+@keyframes pu{to{transform:scale(1.15) rotate(8deg)}}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;backdrop-filter:blur(14px);background:var(--card);border-bottom:1px solid var(--bd)}
+nav{max-width:1100px;margin:auto;display:flex;align-items:center;gap:8px;padding:10px 16px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;margin-right:auto}
+.logo i{font-style:normal;width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;display:grid;place-items:center}
+.links{display:flex;gap:2px}
+.links a{padding:6px 10px;border-radius:8px;font-size:14px;color:var(--mu)}
+.links a:hover,.links a.on{background:var(--blue);color:#fff}
+button,.btn{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:10px 18px;background:var(--blue);color:#fff;font-weight:600;transition:transform .15s,box-shadow .15s;display:inline-block}
+button:hover,.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(37,99,235,.35)}
+.ghost{background:transparent;color:var(--tx);border:1px solid var(--bd)}
+.gold{background:var(--gold);color:var(--navy)}
+#menu{display:none}
+@media(max-width:860px){#menu{display:block}.links{position:fixed;top:0;right:-100%;width:240px;height:100%;background:var(--navy);flex-direction:column;padding:70px 16px;transition:right .3s}.links.open{right:0}.links a{color:#fff;font-size:16px}}
+main{max-width:1100px;margin:auto;padding:24px 16px 60px;min-height:70vh}
+.page{animation:fi .45s}
+@keyframes fi{from{opacity:0;transform:translateY(14px)}}
+.crumb{font-size:13px;color:var(--mu);margin-bottom:8px}
+h1{font-size:clamp(28px,5vw,48px);line-height:1.15;margin:.2em 0}
+h2{margin:1.6em 0 .5em}
+.hero{background:linear-gradient(135deg,var(--navy),#1d3a8a);color:#fff;border-radius:24px;padding:clamp(28px,6vw,64px);position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;background:var(--sky);opacity:.25;border-radius:30%;transform:rotate(20deg)}
+.hero p{max-width:560px;opacity:.9}
+.tag{display:inline-block;background:var(--gold);color:var(--navy);padding:3px 12px;border-radius:99px;font-size:12px;font-weight:700}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.card{background:var(--card);backdrop-filter:blur(10px);border:1px solid var(--bd);border-radius:18px;padding:20px;box-shadow:0 6px 24px rgba(16,27,53,.07);transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.num{font-size:40px;font-weight:800;color:var(--blue)}
+.av{width:64px;height:64px;border-radius:16px;display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;font-weight:800;font-size:22px;margin-bottom:8px}
+.masonry{columns:3 200px;gap:14px}
+.masonry div{break-inside:avoid;margin-bottom:14px;border-radius:16px;overflow:hidden;cursor:zoom-in;display:grid;place-items:end start;padding:14px;color:#fff;font-weight:700;transition:transform .3s}
+.masonry div:hover{transform:scale(1.03)}
+input,textarea,select{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--bd);background:var(--bg);color:var(--tx);margin:4px 0 12px}
+.bar{height:22px;border-radius:8px;background:linear-gradient(90deg,var(--blue),var(--sky));transition:width 1s}
+.chips button{margin:0 6px 8px 0;padding:6px 14px;font-size:13px}
+#toast{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translate(-50%,120px);background:var(--navy);color:#fff;padding:12px 22px;border-radius:12px;transition:transform .3s;z-index:90}
+#toast.show{transform:translate(-50%,0)}
+#top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;padding:0;display:none}
+#lb{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;place-items:center;z-index:95;color:#fff;font-size:24px;padding:20px;text-align:center;cursor:zoom-out}
+footer{background:var(--navy);color:#cbd6f3;padding:30px 16px;text-align:center;font-size:14px}
+.ov{overflow-x:auto}
+table{border-collapse:collapse;width:100%}td,th{padding:8px;border-bottom:1px solid var(--bd);text-align:left}
+.ad{display:grid;grid-template-columns:200px 1fr;gap:16px}@media(max-width:700px){.ad{grid-template-columns:1fr}}
+.ad .card a{display:block;padding:8px;border-radius:8px;cursor:pointer}.ad .card a:hover{background:var(--bd)}
+</style></head><body>
+<div id="load"><div style="text-align:center"><b>M</b>SMK Miftahul Ulum</div></div>
+<div id="prog"></div>
+<header><nav>
+<a class="logo" href="#beranda"><i>M</i><span>SMK Miftahul Ulum</span></a>
+<div class="links" id="links"></div>
+<button class="ghost" id="theme" aria-label="Ganti tema">◐</button>
+<button id="menu" aria-label="Menu">☰</button>
+</nav></header>
+<main id="app"></main>
+<footer><b>SMK Miftahul Ulum Alamata</b><br>Jl. RA. Kartini RT 06 RW 02, Desa Sukorejo, Kec. Tambakrejo, Kab. Bojonegoro, Jawa Timur<br>NPSN 70055215 · Yayasan Miftahul Ulumillah<br><br><i>Terampil, Kreatif, Berkarakter, dan Siap Menghadapi Masa Depan.</i></footer>
+<button id="top" aria-label="Kembali ke atas">↑</button>
+<div id="toast"></div><div id="lb"></div>
+<script>
+const $=s=>document.querySelector(s);
+const MENU=[["beranda","Beranda"],["profil","Profil"],["jurusan","Jurusan"],["guru","Guru"],["siswa","Siswa"],["galeri","Galeri"],["berita","Berita"],["kontak","Kontak"]];
+const DEF={news:[
+{id:1,cat:"Pengumuman",t:"Pendaftaran Peserta Didik Baru Dibuka",d:"Informasi pendaftaran siswa baru program keahlian DKV dapat diperoleh di sekretariat sekolah.",x:"SMK Miftahul Ulum Alamata membuka pendaftaran peserta didik baru. Calon siswa dapat mendaftar langsung di sekolah pada hari dan jam kerja. Hubungi sekretariat untuk persyaratan lengkap."},
+{id:2,cat:"Kegiatan",t:"Teaching Factory DKV: Praktik Produksi Desain",d:"Siswa DKV belajar langsung memproduksi karya desain untuk kebutuhan nyata.",x:"Melalui Teaching Factory, siswa berlatih mengerjakan proyek desain grafis, fotografi, dan videografi dengan standar kerja industri kreatif."},
+{id:3,cat:"Agenda",t:"Agenda Refleksi Pembelajaran Berkala",d:"Guru dan siswa melakukan refleksi pembelajaran untuk peningkatan mutu.",x:"Refleksi dilakukan secara berkala untuk menilai ketercapaian pembelajaran dan menyusun tindak lanjut perbaikan."}],
+ann:["Pembelajaran berlangsung pagi hari, Senin sampai Sabtu.","Pendaftaran siswa baru sedang dibuka."],
+stat:{siswa:37,guru:12,rombel:2,prodi:1,l:19,p:18}};
+let S=JSON.parse(JSON.stringify(DEF));
+try{const v=localStorage.getItem("smkmu");if(v)S=Object.assign(S,JSON.parse(v))}catch(e){}
+const save=()=>{try{localStorage.setItem("smkmu",JSON.stringify(S))}catch(e){}};
+function toast(m){const t=$("#toast");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),2500)}
+const e=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const crumb=n=>`<div class="crumb"><a href="#beranda">Beranda</a> › ${n}</div>`;
+const G=["linear-gradient(135deg,#2563EB,#38BDF8)","linear-gradient(135deg,#101B35,#2563EB)","linear-gradient(135deg,#F5B942,#f08a24)","linear-gradient(135deg,#38BDF8,#7c5cff)"];
+const GAL=["Kegiatan pembelajaran","Praktik DKV","Ekstrakurikuler","Kegiatan sekolah","Dokumentasi siswa","Fasilitas sekolah","Desain grafis","Videografi"];
+const P={
+beranda:()=>`<section class="hero"><span class="tag">Kurikulum Merdeka</span><h1>Membangun Generasi Kreatif, Terampil, dan Berkarakter.</h1><p>SMK Miftahul Ulum Alamata di Bojonegoro membekali siswa dengan keterampilan Desain Komunikasi Visual yang siap menghadapi dunia kerja dan teknologi digital.</p><a class="btn gold" href="#profil">Jelajahi Sekolah</a> <a class="btn ghost" style="color:#fff;border-color:#fff6" href="#kontak">Hubungi Kami</a></section>
+<div class="grid" style="margin-top:18px">${[["siswa","Siswa"],["guru","Guru"],["rombel","Rombel"],["prodi","Program Keahlian"]].map(([k,l])=>`<div class="card"><div class="num" data-n="${S.stat[k]}">0</div>${l}</div>`).join("")}</div>
+<h2>Keunggulan Sekolah</h2><div class="grid">${[["🎨","Praktik Kreatif","Pembelajaran berbasis proyek desain nyata."],["🏭","Teaching Factory","Budaya kerja industri di lingkungan sekolah."],["🤝","Karakter","Nilai religius dan akhlak dalam keseharian."],["💻","Digital","Memanfaatkan perangkat dan aplikasi desain modern."]].map(a=>`<div class="card"><div style="font-size:30px">${a[0]}</div><b>${a[1]}</b><p>${a[2]}</p></div>`).join("")}</div>
+<h2>Program DKV</h2><div class="card"><b>Desain Komunikasi Visual</b><p>Desain grafis, fotografi, videografi, ilustrasi digital, branding, dan multimedia.</p><a class="btn" href="#jurusan">Lihat Jurusan</a></div>
+<h2>Pengumuman</h2><div class="card">${S.ann.map(a=>`<p>📢 ${e(a)}</p>`).join("")||"Belum ada pengumuman."}</div>
+<h2>Berita Terbaru</h2><div class="grid">${S.news.slice(0,3).map(newsCard).join("")}</div>
+<h2>Testimoni</h2><div class="grid"><div class="card">“Belajar desain jadi menyenangkan karena langsung praktik.”<br><small>Contoh testimoni siswa (placeholder)</small></div><div class="card">“Anak saya lebih percaya diri berkarya.”<br><small>Contoh testimoni wali murid (placeholder)</small></div></div>`,
+profil:()=>`${crumb("Profil")}<h1>Profil Sekolah</h1>
+<div class="grid"><div class="card"><b>Identitas</b><div class="ov"><table>${[["Nama","SMK Miftahul Ulum Alamata"],["NPSN","70055215"],["Status","Swasta"],["Yayasan","Yayasan Miftahul Ulumillah"],["Kepala Sekolah","Ainun Nafi’ah, S.Pd"],["Kurikulum","Kurikulum Merdeka"],["Jadwal","Pagi, 6 hari seminggu"]].map(r=>`<tr><th>${r[0]}</th><td>${r[1]}</td></tr>`).join("")}</table></div></div>
+<div class="card"><b>Sarana dan Prasarana</b><div class="ov"><table><tr><th>Ruang kelas</th><td>1</td></tr><tr><th>Laboratorium</th><td>1</td></tr><tr><th>Luas tanah</th><td>2.000 m²</td></tr><tr><th>Rombel</th><td>${S.stat.rombel}</td></tr></table></div></div></div>
+<h2>Sambutan Kepala Sekolah</h2><div class="card">Assalamu’alaikum Wr. Wb. Selamat datang di website resmi SMK Miftahul Ulum Alamata. Kami berkomitmen mencetak lulusan yang terampil, kreatif, dan berkarakter. <br><b>Ainun Nafi’ah, S.Pd</b></div>
+<h2>Visi</h2><div class="card"><p style="font-size:1.15em">“Terwujudnya generasi yang Beriman, Bertaqwa, Berkarakter, siap bekerja dan berwirausaha dengan berbasis teknologi yang berwawasan lingkungan.”</p></div><h2>Misi</h2><div class="card"><ul><li>Menyelenggarakan pendidikan yang berbasis Agama.</li><li>Membiasakan siswa bersikap sesuai norma-norma yang berlaku.</li><li>Mengoptimalkan teknologi informasi dalam mendukung pembelajaran dan kewirausahaan.</li><li>Mengembangkan kemampuan berwirausaha melalui kerja sama dengan dunia kerja.</li><li>Meningkatkan kualitas pembelajaran secara inovatif dan kolaboratif sesuai dengan perkembangan zaman.</li><li>Menerapkan kegiatan pembelajaran sesuai kurikulum nasional yang diselaraskan dengan industri dunia usaha dan dunia kerja.</li><li>Memanfaatkan kemajuan teknologi untuk menciptakan pembelajaran yang efektif, inovatif, dan kreatif.</li></ul></div><h2>Tujuan</h2><div class="card"><ol><li>Mewujudkan SMK Miftahul Ulum sebagai sumber daya manusia yang berkualitas, beriman dan bertaqwa kepada Tuhan Yang Maha Esa.</li><li>Memberikan penguasaan atau kompetensi ilmu, kewarganegaraan, iptek, dan budaya.</li><li>Menyiapkan lulusan yang berakhlak mulia, berguna bagi masyarakat, bangsa, dan negara.</li><li>Melaksanakan pembelajaran dan bimbingan secara efektif dan efisien sehingga potensi peserta didik berkembang.</li><li>Membekali peserta didik dengan keterampilan dan etos kerja yang tinggi.</li><li>Menyiapkan peserta didik melanjutkan ke jenjang pendidikan yang lebih tinggi, baik nasional maupun regional.</li><li>Menciptakan iklim sosial sekolah dalam komunikasi, interaksi, dan hubungan kerja sama dengan stakeholder yang harmonis dengan menerapkan manajemen partisipatif yang melibatkan warga sekolah, komite sekolah, yayasan, dunia kerja, dan dunia industri.</li></ol></div><div class="card" style="margin-top:16px">Berdasarkan visi, misi, tujuan, dan kebijakan mutu, SMK Miftahul Ulum berkomitmen memenuhi harapan peserta didik, wali murid, komite, dan dunia industri, serta peraturan perundang-undangan yang berlaku.</div>
+<h2>Sejarah dan Struktur</h2><div class="card">Sejarah sekolah dan bagan struktur organisasi dapat diperbarui oleh admin. Pimpinan: Yayasan Miftahul Ulumillah → Kepala Sekolah → Guru dan tenaga kependidikan.</div>`,
+jurusan:()=>`${crumb("Jurusan")}<h1>Desain Komunikasi Visual</h1><p>Program keahlian yang membekali siswa menyampaikan pesan secara visual melalui media cetak dan digital.</p><div class="grid">${[["Desain Grafis","Poster, layout, dan media promosi."],["Fotografi","Teknik kamera, pencahayaan, dan editing."],["Videografi","Produksi dan penyuntingan video."],["Ilustrasi Digital","Karakter, vektor, dan konsep visual."],["Branding","Logo dan identitas visual."],["Multimedia","Animasi dan konten interaktif."]].map((k,i)=>`<div class="card" style="border-top:4px solid ${["#2563EB","#38BDF8","#F5B942"][i%3]}"><b>${k[0]}</b><p>${k[1]}</p></div>`).join("")}</div><h2>Galeri Karya</h2>${gal(GAL.slice(6).concat(GAL.slice(1,2)))}`,
+guru:()=>{const n=S.stat.guru;return`${crumb("Guru")}<h1>Guru dan Tenaga Kependidikan</h1><p>Total ${n} guru. Data nama dan foto belum tersedia, silakan lengkapi lewat dashboard admin.</p><div class="grid">${(S.teachers||Array.from({length:n},(_, i)=>({n:i==0?"Ainun Nafi’ah, S.Pd":"Nama Guru "+(i+1),j:i==0?"Kepala Sekolah":"Guru",m:i==0?"-":"Mata pelajaran"}))).map(t=>`<div class="card"><div class="av">${e(t.n.trim()[0])}</div><b>${e(t.n)}</b><br><small>${e(t.j)} · ${e(t.m)}</small></div>`).join("")}</div>`},
+siswa:()=>{const s=S.stat,mx=Math.max(s.l,s.p);return`${crumb("Siswa")}<h1>Data Siswa</h1><div class="grid"><div class="card"><div class="num" data-n="${s.siswa}">0</div>Total siswa</div><div class="card"><div class="num" data-n="${s.l}">0</div>Laki-laki</div><div class="card"><div class="num" data-n="${s.p}">0</div>Perempuan</div><div class="card"><div class="num" data-n="${s.rombel}">0</div>Rombel</div></div>
+<h2>Komposisi</h2><div class="card">Laki-laki<div class="bar" style="width:${s.l/mx*100}%"></div><br>Perempuan<div class="bar" style="width:${s.p/mx*100}%;background:linear-gradient(90deg,var(--gold),#f08a24)"></div></div>`},
+galeri:()=>`${crumb("Galeri")}<h1>Galeri</h1><p>Klik gambar untuk memperbesar. Foto asli dapat diunggah kemudian; kartu ini adalah penanda tempat.</p>${gal(GAL)}`,
+berita:q=>{const c=q.get("c")||"",s=q.get("s")||"",l=S.news.filter(n=>(!c||n.cat==c)&&n.t.toLowerCase().includes(s.toLowerCase()));return`${crumb("Berita")}<h1>Berita dan Informasi</h1><input id="sr" placeholder="Cari berita…" value="${e(s)}"><div class="chips">${["","Pengumuman","Kegiatan","Agenda"].map(k=>`<button class="${k==c?"":"ghost"}" onclick="location.hash='#berita?c=${k}'">${k||"Semua"}</button>`).join("")}</div><div class="grid">${l.map(newsCard).join("")||"<p>Tidak ada berita.</p>"}</div>`},
+kontak:()=>`${crumb("Kontak")}<h1>Kontak</h1><div class="grid"><div class="card"><b>Alamat</b><p>Jl. RA. Kartini RT 06 RW 02, Desa Sukorejo, Kec. Tambakrejo, Kab. Bojonegoro, Jawa Timur</p><p>WhatsApp: 08xx-xxxx-xxxx (placeholder)<br>Email: info@smkmiftahululum.sch.id (placeholder)<br>Jam: Senin–Sabtu, pagi</p><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=SMK+Miftahul+Ulum+Alamata+Tambakrejo+Bojonegoro">Buka di Google Maps</a></div>
+<div class="card"><b>Kirim Pesan</b><br><label>Nama<input id="cn"></label><label>Pesan<textarea id="cm" rows="4"></textarea></label><button onclick="sendMsg()">Kirim</button></div></div>`,
+admin:()=>{if(sessionStorage.getItem("adm")!="1")return`${crumb("Admin")}<h1>Login Admin</h1><div class="card" style="max-width:360px"><label>Kata sandi<input id="pw" type="password"></label><button onclick="login()">Masuk</button><p><small>Mode demo: tersimpan di peramban ini saja. Autentikasi sungguhan memerlukan backend (mis. Supabase).</small></p></div>`;
+return`${crumb("Admin")}<h1>Dashboard Admin</h1><div class="ad"><div class="card"><a onclick="admTab('s')">Statistik</a><a onclick="admTab('n')">Berita</a><a onclick="admTab('a')">Pengumuman</a><a onclick="admTab('g')">Guru</a><a onclick="logout()">Keluar</a></div><div id="at" class="card"></div></div>`}};
+function newsCard(n){return`<a class="card" href="#artikel-${n.id}"><span class="tag">${e(n.cat)}</span><h3>${e(n.t)}</h3><p>${e(n.d)}</p></a>`}
+function gal(a){return`<div class="masonry">${a.map((t,i)=>`<div style="background:${G[i%4]};height:${120+(i*47%90)}px" onclick="lb('${e(t)}')">${e(t)}</div>`).join("")}</div>`}
+function lb(t){const l=$("#lb");l.textContent=t;l.style.display="grid"}
+$("#lb").onclick=()=>$("#lb").style.display="none";
+function sendMsg(){if(!$("#cn").value.trim()||!$("#cm").value.trim())return toast("Lengkapi nama dan pesan");toast("Pesan terkirim (demo, belum ada backend)");$("#cn").value=$("#cm").value=""}
+const PW="admin123";
+function login(){if($("#pw").value==PW){sessionStorage.setItem("adm","1");route()}else toast("Kata sandi salah")}
+function logout(){sessionStorage.removeItem("adm");location.hash="#beranda"}
+function admTab(t){const a=$("#at");
+if(t=="s")a.innerHTML=`<b>Statistik</b>`+["siswa","guru","rombel","l","p"].map(k=>`<label>${{siswa:"Total siswa",guru:"Guru",rombel:"Rombel",l:"Laki-laki",p:"Perempuan"}[k]}<input type="number" id="st${k}" value="${S.stat[k]}"></label>`).join("")+`<button onclick="['siswa','guru','rombel','l','p'].forEach(k=>S.stat[k]=+$('#st'+k).value);delete S.teachers;save();toast('Tersimpan')">Simpan</button>`;
+if(t=="n")a.innerHTML=`<b>Berita</b><input id="nt" placeholder="Judul"><select id="nc"><option>Pengumuman</option><option>Kegiatan</option><option>Agenda</option></select><textarea id="nx" rows="3" placeholder="Isi"></textarea><button onclick="addNews()">Tambah</button><div class="ov"><table>${S.news.map(n=>`<tr><td>${e(n.t)}</td><td><button class="ghost" onclick="delNews(${n.id})">Hapus</button></td></tr>`).join("")}</table></div>`;
+if(t=="a")a.innerHTML=`<b>Pengumuman</b><input id="an" placeholder="Teks pengumuman"><button onclick="if($('#an').value){S.ann.unshift($('#an').value);save();toast('Ditambahkan');admTab('a')}">Tambah</button>${S.ann.map((x,i)=>`<p>${e(x)} <button class="ghost" onclick="S.ann.splice(${i},1);save();admTab('a')">×</button></p>`).join("")}`;
+if(t=="g"){S.teachers=S.teachers||Array.from({length:S.stat.guru},(_, i)=>({n:i==0?"Ainun Nafi’ah, S.Pd":"Nama Guru "+(i+1),j:i==0?"Kepala Sekolah":"Guru",m:i==0?"-":"Mata pelajaran"}));a.innerHTML=`<b>Data Guru</b>`+S.teachers.map((t,i)=>`<div class="grid"><input value="${e(t.n)}" onchange="S.teachers[${i}].n=this.value;save()"><input value="${e(t.j)}" onchange="S.teachers[${i}].j=this.value;save()"><input value="${e(t.m)}" onchange="S.teachers[${i}].m=this.value;save()"></div>`).join("")}}
+function addNews(){const t=$("#nt").value.trim();if(!t)return toast("Judul wajib diisi");const x=$("#nx").value;S.news.unshift({id:Date.now(),cat:$("#nc").value,t,d:x.slice(0,100),x});save();toast("Berita ditambahkan");admTab("n")}
+function delNews(id){S.news=S.news.filter(n=>n.id!=id);save();admTab("n")}
+function route(){const h=location.hash.slice(1)||"beranda",[p,qs]=h.split("?"),q=new URLSearchParams(qs||"");let html;
+if(p.startsWith("artikel-")){const n=S.news.find(n=>n.id==p.slice(8));html=n?`${crumb(`<a href="#berita">Berita</a> › Artikel`)}<span class="tag">${e(n.cat)}</span><h1>${e(n.t)}</h1><p>${e(n.x||n.d)}</p><a class="btn ghost" href="#berita">← Kembali</a>`:"<h1>Artikel tidak ditemukan</h1>"}
+else html=(P[p]||P.beranda)(q);
+const a=$("#app");a.innerHTML=`<div class="page">${html}</div>`;
+$("#links").innerHTML=MENU.map(m=>`<a href="#${m[0]}" class="${p==m[0]||(p.startsWith("artikel")&&m[0]=="berita")?"on":""}">${m[1]}</a>`).join("");
+$("#links").classList.remove("open");window.scrollTo(0,0);
+document.querySelectorAll("[data-n]").forEach(el=>{const t=+el.dataset.n;let c=0;const id=setInterval(()=>{c+=Math.max(1,t/30);if(c>=t){c=t;clearInterval(id)}el.textContent=Math.round(c)},30)});
+const sr=$("#sr");if(sr)sr.onkeydown=ev=>{if(ev.key=="Enter")location.hash="#berita?s="+encodeURIComponent(sr.value)};
+if(p=="admin"&&sessionStorage.getItem("adm")=="1")admTab("s");
+document.title=(p=="beranda"?"":p[0].toUpperCase()+p.slice(1)+" · ")+"SMK Miftahul Ulum Alamata"}
+addEventListener("hashchange",route);
+$("#menu").onclick=()=>$("#links").classList.toggle("open");
+$("#theme").onclick=()=>{const d=document.documentElement,dark=getComputedStyle(d).colorScheme=="dark";d.dataset.theme=dark?"light":"dark"};
+$("#top").onclick=()=>scrollTo({top:0,behavior:"smooth"});
+addEventListener("scroll",()=>{const h=document.documentElement;$("#prog").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight||1)*100)+"%";$("#top").style.display=h.scrollTop>400?"block":"none"});
+route();setTimeout(()=>{$("#load").style.opacity=0;setTimeout(()=>$("#load").remove(),500)},700);
+</script></body></html>
